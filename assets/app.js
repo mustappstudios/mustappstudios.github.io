@@ -38,7 +38,7 @@ const APPS = [
     en: {
       tagline: "Your daily worship routine in one place, from prayer times and the Quran to the Qibla and a dhikr counter.",
       description: [
-        "A simple app with no ads, no membership, and no data collection. Prayer times are calculated astronomically on your device, so no internet connection is required. You can choose from different calculation methods, including Diyanet, and get a notification for each prayer time.",
+        "A simple app with no ads and no membership. Your location is sent to the map service only when you use the Mosque Finder. Prayer times are calculated astronomically on your device, so no internet connection is required. You can choose from different calculation methods, including Diyanet, and get a notification for each prayer time.",
         "Read all 114 surahs with Arabic text and Turkish translation, find the Qibla with the compass, and track your fasts through Ramadan. Audio recitation and the mosque finder need an internet connection.",
       ],
       features: ["Prayer times & notifications", "Quran with Turkish translation", "Audio recitation", "Qibla compass", "Digital prayer beads", "Ramadan & fasting tracker", "Prayers & hadiths", "Mosque finder"],
@@ -46,7 +46,7 @@ const APPS = [
     tr: {
       tagline: "Namaz vakitlerinden Kur'an'a, kıbleden zikirmatiğe kadar günlük ibadet düzeniniz tek bir yerde.",
       description: [
-        "Reklam, üyelik ve veri toplama olmayan sade bir uygulama. Namaz vakitleri cihazınızda astronomik olarak hesaplanır, internet bağlantısı gerekmez. Diyanet dahil farklı hesaplama yöntemleri arasından seçim yapabilir, her vakit için bildirim alabilirsiniz.",
+        "Reklamsız ve üyeliksiz, sade bir uygulama. Konumunuz yalnızca Cami Bulucu'yu kullandığınızda harita servisine gönderilir. Namaz vakitleri cihazınızda astronomik olarak hesaplanır, internet bağlantısı gerekmez. Diyanet dahil farklı hesaplama yöntemleri arasından seçim yapabilir, her vakit için bildirim alabilirsiniz.",
         "114 surenin tamamını Arapça metni ve Türkçe mealiyle okuyun, pusulayla kıble yönünü bulun, Ramazan boyunca oruçlarınızı takip edin. Sesli okuma ve cami bulucu internet bağlantısı gerektirir.",
       ],
       features: ["Namaz vakitleri ve bildirimler", "Türkçe mealli Kur'an-ı Kerim", "Sesli okuma", "Kıble pusulası", "Zikirmatik", "Ramazan ve oruç takibi", "Dua ve hadisler", "Cami bulucu"],

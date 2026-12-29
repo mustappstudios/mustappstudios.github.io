@@ -6,6 +6,8 @@
   <title>Gizlilik Politikası – İslami Yardımcı</title>
   <meta name="description" content="İslami Yardımcı uygulaması için Gizlilik Politikası." />
   <meta name="theme-color" content="#08080F" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/mustapp-profil.svg" type="image/svg+xml" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -13,9 +15,9 @@
       --bg:      #08080F;
       --surface: #0F1A18;
       --border:  rgba(255,255,255,0.07);
-      --primary: #00C6A9;
+      --primary: #FF5C35;
       --text:    #E8F0EF;
-      --muted:   rgba(232,240,239,0.60);
+      --muted:   rgba(232,240,239,0.74);
     }
 
     body {
@@ -61,9 +63,9 @@
     }
     .hero-badge {
       display: inline-block;
-      background: rgba(0,198,169,0.12);
+      background: rgba(255,92,53,0.12);
       color: var(--primary);
-      border: 1px solid rgba(0,198,169,0.25);
+      border: 1px solid rgba(255,92,53,0.25);
       border-radius: 100px;
       padding: 5px 16px;
       font-size: 12px;
@@ -80,7 +82,7 @@
       margin-bottom: 10px;
     }
     .hero h1 span { color: var(--primary); }
-    .updated { font-size: 13px; color: rgba(232,240,239,0.35); margin-top: 8px; }
+    .updated { font-size: 13px; color: rgba(232,240,239,0.62); margin-top: 8px; }
 
     main {
       max-width: 720px;
@@ -148,7 +150,7 @@
     }
     .contact-box span {
       font-size: 13px;
-      color: rgba(232,240,239,0.35);
+      color: rgba(232,240,239,0.62);
       text-transform: uppercase;
       letter-spacing: 0.5px;
       font-weight: 600;
@@ -167,24 +169,27 @@
       text-align: center;
       padding: 28px 24px;
       font-size: 13px;
-      color: rgba(232,240,239,0.3);
+      color: rgba(232,240,239,0.5);
     }
     footer a { color: var(--primary); text-decoration: none; }
+    .logo-img { height: 30px; width: auto; display: block; }
+    .foot-social { display: flex; gap: 10px; justify-content: center; margin-top: 16px; }
+    .foot-social a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 50%; color: rgba(232,240,239,0.55); text-decoration: none; transition: color .2s, border-color .2s; }
+    .foot-social a:hover { color: var(--primary); border-color: var(--primary); }
   </style>
 </head>
 <body>
 
   <header>
-    <a href="/">
-      <div class="logo-mark">M</div>
-      <span class="logo-text">MustApp Studio</span>
+    <a href="/" aria-label="MustApp Studio">
+      <img src="/mustapp-logo-koyu-zemin.svg" alt="MustApp Studio" class="logo-img" width="202" height="32" />
     </a>
   </header>
 
   <div class="hero">
     <div class="hero-badge">Yasal</div>
     <h1>Gizlilik Politikası –<br><span>İslami Yardımcı</span></h1>
-    <p class="updated">Son güncelleme: 6 Ağustos 2026</p>
+    <p class="updated">Son güncelleme: 29 Aralık 2026</p>
   </div>
 
   <main>
@@ -197,7 +202,7 @@
       <h2>1. Topladığımız Bilgiler</h2>
       <p>İslami Yardımcı hesap oluşturmanızı gerektirmez. Adınızı, e-posta adresinizi, telefon numaranızı, kişilerinizi, fotoğraflarınızı, kamera veya mikrofon verinizi, sağlık verinizi ya da finansal bilgilerinizi toplamaz.</p>
       <p>Uygulamada reklam bulunmaz. Analitik, kullanıcı takibi veya çökme raporlama araçları kullanılmaz; uygulamada bu amaçlarla çalışan hiçbir üçüncü taraf bileşeni yoktur.</p>
-      <p>Bize ait bir sunucu bulunmamaktadır. Kişisel verilerinizi toplamıyor, saklamıyor veya işlemiyoruz.</p>
+      <p>Bize ait bir sunucu bulunmamaktadır. MustApp Studio olarak kişisel verilerinizi toplamıyor veya saklamıyoruz. Bazı özellikler çalışmak için üçüncü taraf servislere bağlanır; bu servislere ne gönderildiği 2. ve 4. bölümlerde açıklanmıştır.</p>
     </div>
 
     <div class="section">
@@ -209,13 +214,19 @@
         <li>Yakınınızdaki camileri listelemek</li>
       </ul>
       <p>Namaz vakitleri ve kıble yönü tamamen cihazınızda, astronomik olarak hesaplanır. Bu hesaplamalar için konumunuz cihazınızdan hiçbir yere gönderilmez ve internet bağlantısı gerekmez.</p>
-      <p>Tek istisna Cami Bulucu özelliğidir: yakındaki camileri listeleyebilmek için koordinatlarınız, açık kaynaklı harita servisi OpenStreetMap'in sorgu altyapısı olan Overpass API'ye iletilir. Harita görüntülenirken de baktığınız bölgenin karo görselleri OpenStreetMap sunucularından indirilir. Bu istekler yalnızca Cami Bulucu ekranını açtığınızda yapılır; uygulamanın diğer bölümlerinde konumunuz dışarı çıkmaz.</p>
-      <p>Konum izni vermek zorunda değilsiniz. İzin vermezseniz uygulama, seçtiğiniz şehrin merkez koordinatlarını kullanarak çalışmaya devam eder.</p>
+      <p>Konumunuzla ilgili bilgi yalnızca Cami Bulucu özelliğini kullandığınızda cihazınızdan çıkar. Bu ekranı ilk açtığınızda size bilgi verilir ve onayınız istenir; onay vermezseniz hiçbir istek yapılmaz. Onay verirseniz:</p>
+      <ul>
+        <li><strong>Cami araması:</strong> Enlem ve boylamınız 2 ondalığa (yaklaşık 1 km) yuvarlanarak, arama yarıçapıyla birlikte OpenStreetMap verisini sorgulayan Overpass API'ye gönderilir. Camilere olan mesafe, gerçek konumunuzla cihazınızda hesaplanır.</li>
+        <li><strong>Harita kareleri:</strong> Harita bulunduğunuz yere ortalanır ve ekranda görünen bölgenin kareleri OpenStreetMap sunucularından indirilir. İstenen kareler, bulunduğunuz veya haritada baktığınız bölgeyi belli eder; haritayı yakınlaştırdıkça bu bölge daralır.</li>
+        <li><strong>Cami bildirme bağlantısı:</strong> "Eksik/yanlış cami bildir" düğmesine basarsanız tarayıcınızda OpenStreetMap'in not sayfası açılır. Bağlantıda, aynı şekilde yuvarlanmış konumunuz yer alır. Belirli bir camiyi bildirdiğinizde ise sizin konumunuz değil, caminin koordinatı kullanılır.</li>
+      </ul>
+      <p>Yuvarlama ve onay ekranı 1.0.1 sürümüyle eklenmiştir. Daha eski sürümler, Cami Bulucu açıldığında koordinatları yuvarlamadan gönderir; uygulamayı güncellemenizi öneririz.</p>
+      <p>Konum izni vermek zorunda değilsiniz. İzin vermezseniz uygulama, seçtiğiniz şehrin merkez koordinatlarını kullanarak çalışmaya devam eder; Cami Bulucu da bu merkeze göre arama yapar.</p>
     </div>
 
     <div class="section">
       <h2>3. Cihazınızda Saklanan Veriler</h2>
-      <p>Uygulama içinde oluşturduğunuz tüm veriler yalnızca cihazınızda saklanır ve bize ya da üçüncü bir tarafa hiçbir zaman iletilmez:</p>
+      <p>Uygulama içinde oluşturduğunuz aşağıdaki veriler cihazınızda saklanır ve bize iletilmez:</p>
       <ul>
         <li>Namaz vakti ayarlarınız (hesaplama yöntemi, mezhep, şehir tercihi)</li>
         <li>Oruç günlüğünüz</li>
@@ -223,18 +234,22 @@
         <li>Hadis ve dua favorileriniz</li>
         <li>Kur'an okuma tercihleriniz, kaldığınız yer ve indirilmiş metin önbelleği</li>
         <li>Tema ve bildirim tercihleriniz</li>
+        <li>Cami Bulucu için verdiğiniz konum onayı</li>
       </ul>
-      <p>Uygulamayı cihazınızdan sildiğinizde bu verilerin tamamı silinir. Bu verilerin bizde bir yedeği bulunmadığı için tarafımızca geri getirilmesi mümkün değildir.</p>
+      <p><strong>Cihaz yedeklemesi:</strong> Telefonunuzda yedekleme açıksa bu veriler, işletim sisteminin yedekleme özelliğiyle kendi Google (Android) veya iCloud (iOS) hesabınıza yedeklenebilir. Böylece telefon değiştirdiğinizde kayıtlarınızı geri yükleyebilirsiniz. Bu yedeklere bizim erişimimiz yoktur. Yedeklemeyi telefonunuzun ayarlarından kapatabilirsiniz.</p>
+      <p>Uygulamayı cihazınızdan sildiğinizde bu veriler cihazınızdan silinir; varsa yedekteki kopya hesabınızda kalabilir. Verileriniz bizde bulunmadığı için tarafımızca geri getirilmesi mümkün değildir.</p>
     </div>
 
     <div class="section">
       <h2>4. Üçüncü Taraf Servisler</h2>
-      <p>Uygulama, yalnızca ilgili özellikleri kullandığınızda aşağıdaki servislere bağlanır. Bu servislere kimliğinizi belirleyen hiçbir bilgi gönderilmez; hesap, kullanıcı adı veya cihaz kimliği iletilmez.</p>
+      <p>Uygulama, yalnızca ilgili özellikleri kullandığınızda aşağıdaki servislere bağlanır. Bu servislere adınız, hesap bilginiz veya cihaz kimliğiniz gönderilmez.</p>
+      <p><strong>IP adresi:</strong> Her internet bağlantısında olduğu gibi, bu servisler bağlantı kurduğunuz IP adresini ve isteğin zamanını görür. IP adresi yaklaşık konumunuz hakkında fikir verebilir. Servislerin bu bilgileri ne kadar sakladığı kendi gizlilik politikalarına bağlıdır.</p>
       <ul>
-        <li><strong>api.quran.com</strong> (Quran Foundation) — Kur'an-ı Kerim metni ve meali. Metin bir kez indirilip cihazınızda saklanır, sonraki açılışlarda tekrar istek yapılmaz.</li>
-        <li><strong>verses.quran.com</strong> — Sesli okuma için ses dosyaları. Bu dosyalar indirilmez, dinlediğiniz sürece akıtılır.</li>
-        <li><strong>overpass-api.de</strong> (OpenStreetMap) — Yakındaki camilerin aranması. Koordinatlarınız yalnızca bu istekle iletilir.</li>
-        <li><strong>tile.openstreetmap.org</strong> (OpenStreetMap) — Harita görselleri.</li>
+        <li><strong>api.quran.com</strong> (Quran Foundation) — Sure ve kâri listeleri, Kur'an-ı Kerim metni, meali ve ses bağlantıları. Açtığınız surenin numarası ile seçtiğiniz meal ve kâri gönderilir; konumunuz gönderilmez. İndirilen metin cihazınızda saklanır, aynı içerik için tekrar istek yapılmaz.</li>
+        <li><strong>verses.quran.com</strong> — Sesli okuma için ses dosyaları. Dinlediğiniz ayetlerin dosyaları istenir; dosyalar kalıcı olarak indirilmez, dinlediğiniz sürece akıtılır.</li>
+        <li><strong>overpass-api.de</strong> (OpenStreetMap verisi) — Yakındaki camilerin aranması. Yuvarlanmış koordinatınız ve arama yarıçapı gönderilir.</li>
+        <li><strong>tile.openstreetmap.org</strong> (OpenStreetMap) — Harita kareleri. Haritada görünen bölge iletilmiş olur.</li>
+        <li><strong>www.openstreetmap.org</strong> (OpenStreetMap) — Yalnızca cami bildirme bağlantısına bastığınızda tarayıcınızda açılır.</li>
       </ul>
       <p>Bu servislerin kendi gizlilik uygulamaları için <a href="https://quran.com/privacy" target="_blank" rel="noopener">Quran.com Gizlilik Politikası</a> ve <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Vakfı Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
       <p>Yol tarifi aldığınızda veya kaynak bağlantılarına dokunduğunuzda cihazınızın harita uygulaması ya da tarayıcısı açılır. Bu noktadan sonra ilgili uygulamanın kendi gizlilik politikası geçerlidir.</p>
@@ -252,13 +267,13 @@
 
     <div class="section">
       <h2>7. Çocukların Gizliliği</h2>
-      <p>İslami Yardımcı genel kitleye yöneliktir ve 13 yaş altı çocuklara özel olarak yönlendirilmemiştir. Çocuklardan bilerek kişisel bilgi toplamıyoruz. Uygulama zaten hiçbir kullanıcıdan kişisel bilgi toplamamaktadır.</p>
+      <p>İslami Yardımcı genel kitleye yöneliktir ve 13 yaş altı çocuklara özel olarak yönlendirilmemiştir. Çocuklardan bilerek kişisel bilgi toplamıyoruz. MustApp Studio, yaşı ne olursa olsun hiçbir kullanıcıdan kişisel bilgi toplamamaktadır.</p>
     </div>
 
     <div class="section">
       <h2>8. Haklarınız</h2>
-      <p>Verileriniz yalnızca kendi cihazınızda bulunduğu için tamamen sizin kontrolünüzdedir. Uygulama içinden ayarlarınızı değiştirebilir, kayıtlarınızı silebilir veya uygulamayı kaldırarak tüm verileri kalıcı olarak silebilirsiniz.</p>
-      <p>Sizden veri toplamadığımız için erişim, düzeltme veya silme talebiyle bize başvurmanıza gerek yoktur; bu işlemleri doğrudan cihazınızdan yapabilirsiniz.</p>
+      <p>Verileriniz cihazınızda ve açıksa kendi cihaz yedeğinizde bulunduğu için sizin kontrolünüzdedir. Uygulama içinden ayarlarınızı değiştirebilir, kayıtlarınızı silebilir veya uygulamayı kaldırarak cihazınızdaki verileri silebilirsiniz. Yedekteki kopyayı Google veya Apple hesabınızın yedekleme ayarlarından silebilirsiniz.</p>
+      <p>Sizden veri toplamadığımız için erişim, düzeltme veya silme talebiyle bize başvurmanıza gerek yoktur; bu işlemleri kendiniz yapabilirsiniz.</p>
     </div>
 
     <div class="section">
@@ -281,6 +296,12 @@
 
   <footer>
     <p>© 2026 MustApp Studio · <a href="/">mustappstudio.com</a></p>
+    <div class="foot-social" aria-label="Sosyal medya">
+      <a href="https://www.instagram.com/mustappstudio" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a href="https://x.com/mustappstudio" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+      <a href="https://www.tiktok.com/@mustappstudio" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+      <a href="https://www.youtube.com/@mustappstudio" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    </div>
   </footer>
 
 </body>
