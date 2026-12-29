@@ -179,12 +179,19 @@
 
     <div class="section">
       <h2>User Data</h2>
-      <p>Your expense records are stored only on your device and are never transmitted to any server.</p>
+      <p>Your expense records are stored on your device. Except for the limited information described below, they are not sent to any server.</p>
     </div>
 
     <div class="section">
       <h2>Anonymous Usage Statistics</h2>
       <p>Anonymous usage data is collected via Google Firebase to improve the app experience. This data includes which screens are used and app crash reports. The collected data contains no personally identifiable information and is only associated with a randomly generated anonymous device identifier.</p>
+    </div>
+
+    <div class="section">
+      <h2>Expense Information Sent to Analytics</h2>
+      <p>When you add or edit an expense, its category, currency, and amount range (for example, 100–500) are sent to Firebase Analytics. When you delete an expense, its category and currency are sent, and when you filter by category, the category you select is sent. The names of categories you create yourself are sent as you typed them, so we recommend not using personal information in category names.</p>
+      <p style="margin-top: 14px;">The exact amount of an expense and the description you enter for it are not sent to Firebase Analytics.</p>
+      <p style="margin-top: 14px;">The app does not currently have a setting to turn this data transmission off. To stop it, you can uninstall the app from your device; this does not delete data that has already been sent.</p>
     </div>
 
     <div class="section">
@@ -205,7 +212,7 @@
 
     <div class="section">
       <h2>Data Security</h2>
-      <p>Your expense data is stored entirely on your device and is never sent to any server. The app allows you to export your data as a JSON file and save it to your device; this action only occurs at your explicit request.</p>
+      <p>Your expense data is stored on your device and, except for the limited information described above, is not sent to any server. The app allows you to export your data as a JSON file and save it to your device; this action only occurs at your explicit request.</p>
     </div>
 
     <div class="section">
