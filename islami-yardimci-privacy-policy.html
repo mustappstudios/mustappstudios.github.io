@@ -189,7 +189,7 @@
   <div class="hero">
     <div class="hero-badge">Legal</div>
     <h1>Privacy Policy –<br><span>İslami Yardımcı</span></h1>
-    <p class="updated">Last updated: December 29, 2026</p>
+    <p class="updated">Last updated: December 30, 2026</p>
   </div>
 
   <main>
@@ -213,14 +213,15 @@
         <li>Calculating the direction of the qibla</li>
         <li>Listing mosques near you</li>
       </ul>
+      <p>None of these features requires your precise location. On Android, the app requests only the approximate location permission and cannot access your precise location. On iPhone, you can turn off "Precise Location" when granting permission or later in Settings; the app also works with your approximate location.</p>
       <p>Prayer times and the qibla direction are calculated astronomically, entirely on your device. Your location is not sent anywhere for these calculations, and no internet connection is required.</p>
       <p>Information about your location leaves your device only when you use the Mosque Finder feature. The first time you open that screen, you are informed and asked for your consent; if you do not consent, no request is made. If you consent:</p>
       <ul>
-        <li><strong>Mosque search:</strong> Your latitude and longitude are rounded to 2 decimal places (about 1 km) and sent, together with the search radius, to the Overpass API, which queries OpenStreetMap data. The distance to each mosque is calculated on your device using your actual location.</li>
+        <li><strong>Mosque search:</strong> Your latitude and longitude are rounded to 2 decimal places (about 1 km) and sent, together with the search radius, to the Overpass API, which queries OpenStreetMap data. The distance to each mosque is calculated on your device, using the unrounded location held there, and is shown as an approximate value.</li>
         <li><strong>Map tiles:</strong> The map is centred on where you are, and the tiles for the area shown on screen are downloaded from OpenStreetMap servers. The requested tiles reveal the area you are in or are viewing on the map; the more you zoom in, the smaller that area becomes.</li>
         <li><strong>Mosque report link:</strong> If you tap the "Eksik/yanlış cami bildir" (report a missing or incorrect mosque) button, the OpenStreetMap note page opens in your browser. The link contains your location, rounded in the same way. When you report a specific mosque, the coordinates of that mosque are used instead of your own location.</li>
       </ul>
-      <p>Rounding and the consent screen were added in version 1.0.1. Earlier versions send unrounded coordinates when the Mosque Finder is opened; we recommend updating the app.</p>
+      <p>Rounding, the consent screen, and requesting only the approximate location permission on Android were introduced with version 1.0.2. Versions previously released to the public also request the precise location permission on Android and, when the Mosque Finder is opened, send unrounded coordinates without asking for consent; we recommend updating the app.</p>
       <p>You are not required to grant location permission. If you decline, the app continues to work using the centre coordinates of a city you select; the Mosque Finder also searches around that centre.</p>
     </div>
 
